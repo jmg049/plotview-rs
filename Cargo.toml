@@ -1,0 +1,23 @@
+[package]
+name = "plotview-rs"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "plotview-rs"
+path = "src/main.rs"
+
+[lib]
+name = "plotview_rs"
+path = "src/lib.rs"
+
+[dependencies]
+gtk = "0.18"
+webkit2gtk = "2.0"
+raw-window-handle = "0.6"
+clap = { version = "4.4", features = ["derive"] }
+anyhow = "1.0"
+thiserror = "1.0"
+tempfile = "3.8"
+webbrowser = "1.0"
+notify = "8.2.0"
